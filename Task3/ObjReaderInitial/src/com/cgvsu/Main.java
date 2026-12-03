@@ -12,7 +12,7 @@ public class Main {
 
     public static void main(String[] args) throws IOException {
 
-        Path fileName = Path.of("D:\\vsudocs\\cg\\3DModels\\Faceform\\AlexWithTexture\\AlexNeutralWrapped.obj");
+        Path fileName = Path.of("C:\\Users\\Gusser\\IdeaProjects\\triangle_filling\\CGVSU\\Task3\\ObjReaderInitial\\WrapBody.obj");
         String fileContent = Files.readString(fileName);
 
         System.out.println("Loading model ...");
